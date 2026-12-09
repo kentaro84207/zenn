@@ -1,12 +1,12 @@
 ---
-title: "YAMAP STORE の Shopify アプリを Dev Dashboard に引っ越した"
+title: "Shopify カスタムアプリを Dev Dashboard に引っ越した"
 emoji: "🛍️"
 type: "tech"
-topics: ["Shopify", "ShopifyCLI"]
-published: false
+topics: ["shopify"]
+published: true
 publication_name: "yamap_dev"
 ---
-この記事はYAMAPアドベントカレンダー9日目の記事です。
+この記事はYAMAP エンジニア Advent Calendar 2026の9日目の記事です。
 
 https://qiita.com/advent-calendar/2026/yamap-engineers
 
